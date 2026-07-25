@@ -21,17 +21,19 @@ Many people struggle to remember medicine schedules and maintain organized healt
 - Scheduling: node-cron
 
 ## Project Workflow
-User
-  ↓
-Login / Signup
-  ↓
-Dashboard
-  ↓
-Add Medicine / Health Data
-  ↓
-Store Data in Database
-  ↓
-Reminder System / Charts / Reports
-  ↓
-Health Insights & Monitoring
+flowchart TD
+    A[User] --> B[Login / Signup]
+    B --> C[Dashboard]
+
+    C --> D[Add Medicine]
+    C --> E[Add Health Data]
+
+    D --> F[Store Data in Database]
+    E --> F
+
+    F --> G[Reminder System]
+    F --> H[Charts & Reports]
+
+    G --> I[Health Monitoring]
+    H --> I
 
