@@ -21,11 +21,17 @@ Many people struggle to remember medicine schedules and maintain organized healt
 - Scheduling: node-cron
 
 ## Project Workflow
-```text
-User → Login / Signup → Dashboard
-        ↓
-   Add Medicine / Health Data
-        ↓
-   Store in Database
-        ↓
-   Reminder System / Charts / Reports
+User
+  ↓
+Login / Signup
+  ↓
+Dashboard
+  ↓
+Add Medicine / Health Data
+  ↓
+Store Data in Database
+  ↓
+Reminder System / Charts / Reports
+  ↓
+Health Insights & Monitoring
+
