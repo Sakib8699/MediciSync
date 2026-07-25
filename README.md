@@ -20,7 +20,9 @@ Many people struggle to remember medicine schedules and maintain organized healt
 - Authentication: JWT, bcryptjs
 - Scheduling: node-cron
 
-## Project Workflow
+## System Flow Diagram
+
+```mermaid
 flowchart TD
     A[User] --> B[Login / Signup]
     B --> C[Dashboard]
@@ -36,4 +38,5 @@ flowchart TD
 
     G --> I[Health Monitoring]
     H --> I
+```
 
